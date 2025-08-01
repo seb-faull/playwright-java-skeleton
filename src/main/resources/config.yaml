@@ -1,0 +1,5 @@
+browsers:
+  chrome: chromium
+  firefox: firefox
+  webkit: webkit
+baseUrl: https://example.com
